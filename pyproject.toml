@@ -1,0 +1,13 @@
+[project]
+name = "cleartrade"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "akshare==1.18.57",
+    "qs-codec==1.5.0",
+    "requests>=2.33.1",
+]
+
+[[tool.uv.index]]
+url = "https://mirrors.aliyun.com/pypi/simple"
+default = true
